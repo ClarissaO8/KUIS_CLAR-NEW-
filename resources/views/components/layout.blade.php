@@ -269,6 +269,20 @@
                         </a>
                     </li>
 
+                     <li class="nav-item">
+                        <a href="{{ route('prodi.index') }}"
+                           class="nav-link">
+                            Program Studi
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <form action="/logout" method="post">
+                            @csrf
+                        <button type ="submit">Logout</button>
+                        </form>
+                    </li>
+
                 </ul>
 
             </div>
